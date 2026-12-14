@@ -157,17 +157,19 @@ Full schematics are in [`hardware/schematics/`](hardware/schematics/).
 ## Repo layout
 
 ```
-fire-alert-pillow/
+Smoke-Alarm-Bed-Shaker/
 ├── README.md
 ├── firmware/
 │   ├── listener_s3/listener_s3.ino
 │   └── bedside_c3/bedside_c3.ino
 ├── hardware/
 │   └── schematics/
-├── enclosures/
-│   ├── listener/
-│   └── bedside/
-└── images/
+│       ├── Bed_Shaker.kicad_sch          # bedside unit (KiCad)
+│       ├── smoke_alarm_shaker.kicad_sym  # custom symbol library
+│       └── bedside_schematic.png
+└── enclosures/
+    ├── listener/   # listener_base_v10, listener_lid_v11, listener_plate_v12 (.stl)
+    └── bedside/    # shaker_top_v7, shaker_bottom_v7, shaker_pins_v7 (.stl)
 ```
 
 ---
